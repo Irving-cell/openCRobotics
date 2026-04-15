@@ -72,6 +72,8 @@ Riverdale University 面临的表面问题是课堂出勤率持续下降，很�
 
 ## 3. 反馈回路
 
+> 补充图示见：[`systems-thinking-empty-lecture-hall-causal-loop-diagram.md`](./systems-thinking-empty-lecture-hall-causal-loop-diagram.md)
+
 ## 3.1 强化回路（Reinforcing Loops）
 
 ### R1：低出勤 - 低互动 - 更低出勤
